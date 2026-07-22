@@ -15,10 +15,10 @@ test('Recolectar todas las filas de la tabla en DemoQA', async ({ page }) => {
 
   await page.getByText('Elements').click();
   await page.getByText('Web Tables').click();
- 
+
   const tableContainer = page.locator('//table[contains(@class, "table-striped")]');
   const rows = await tableContainer.locator('tbody tr').all();
-
+  
   const empleados: Datospersonales[] = [];
 
   for (let i = 0; i < rows.length; i++) {
